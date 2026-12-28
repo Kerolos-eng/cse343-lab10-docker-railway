@@ -1,0 +1,6 @@
+$ curl http://localhost:5000/api/health
+{"status":"ok"}
+$ curl -X POST .../api/tasks
+{"title":"Lab 10 evidence task","description":"Created via Docker container","done":false,"_id":"6b32d99d92a447c5f01973e7","createdAt":"2026-12-28T21:50:21.778Z","updatedAt":"2026-12-28T21:50:21.778Z","__v":0}
+$ curl http://localhost:5000/api/tasks
+[{"_id":"6b32d99d92a447c5f01973e7","title":"Lab 10 evidence task","description":"Created via Docker container","done":false,"createdAt":"2026-12-28T21:50:21.778Z","updatedAt":"2026-12-28T21:50:21.778Z","__v":0},{"_id":"6b32d8dbef71de632bc88292","title":"Lab 10 test task","description":"via docker","done":false,"createdAt":"2026-12-28T21:47:07.176Z","updatedAt":"2026-12-28T21:47:07.176Z","__v":0}]

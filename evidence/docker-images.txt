@@ -1,0 +1,1 @@
+IMAGE cse343-lab10:latest 273MB
